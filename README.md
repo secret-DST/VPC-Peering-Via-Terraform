@@ -76,6 +76,7 @@ for reference:
 
 
 For this reason, it is recommended to leverage "transit gateway" if your setup cloud architecture required more than 10 VPCs. It has a far simpler
-and modern-friendly setup - making maintenance seamless and timely. For more on Transit Gateway refer to my transit gateway repo.
+and modern-friendly setup - making maintenance seamless and timely. For more on Transit Gateway refer to my transit gateway repo:
+https://github.com/secret-DST/AWS-Transit-Gateway-via-Terraform.git
 
 
